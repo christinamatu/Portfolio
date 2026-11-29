@@ -4,8 +4,6 @@ You can click the Preview link to take a look at your changes.
 --->
 
 ## Hello, I'm Christina 
-🔬 Research Associate in an R&D microscopy lab, analyzing material characterization 
-
 🎓 Master of Science in Analytics Student at Georgia Tech
 
 📊 Passionate about Data Science, Machine Learning and Scientific Data Analysis
