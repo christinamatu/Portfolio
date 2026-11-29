@@ -3,8 +3,6 @@ christinamatu/christinamatu is a ✨ special ✨ repository because its `README.
 You can click the Preview link to take a look at your changes.
 --->
 
-<img width="1584" height="396" alt="Purple and Peach Fluid Name LinkedIn Banner" src="https://github.com/user-attachments/assets/940c5601-b8aa-461e-940c-47b25b045024" />
-
 ## Hello, I'm Christina 
 🔬 Research Associate in an R&D microscopy lab, analyzing material characterization 
 
